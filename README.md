@@ -1,0 +1,2 @@
+# Quantum-Beta-Distributed-Multi-Objective-Particle-Swarm-Optimization-Algorithm-QB-MOPSO-
+This repository provides the data preprocessing scripts, and configuration files to reproduce the experiments and results reported in the paper:  A Novel Quantum Beta Distributed Multi-Objective Particle Swarm Optimization Algorithm for Fake Accounts Detection Ahlem Aboud, Nizar Rokbani, Seyedali Mirjalili, Amir Hussain, Adel M. Alimi
